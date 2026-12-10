@@ -8,5 +8,21 @@
 <body>
     <h1>sample</h1>
     <p>This is my Javascript</p>
+    <div id="display">
+
+    </div>
+    <script>
+    //declare variables and assign values
+    let ICT, TLE, CAT, sum;
+    ICT = 95;
+    TLE = 93;
+    CAT = 98;
+    sum = ICT + TLE + CAT;
+    
+    //display output
+    window.alert("The su of 3 subjects is : " + sum); //concatenate
+    document.getElementById("display").innerHTML = "The average of the 3 subjects is :" + sum/3;
+
+    </script>
 </body>
 </html>
